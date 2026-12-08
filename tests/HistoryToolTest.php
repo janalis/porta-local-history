@@ -119,6 +119,7 @@ final class HistoryToolTest extends TestCase
             TestWorkspaceEditor::create(),
             TestParticipants::create(),
             TestProjectSwitcher::create(),
+            null,
         ));
         $api = $manager->api('local-history', $this->project->dir, $settings);
         $api->registerListTool(HistoryTool::TOOL, title: 'Local History');
